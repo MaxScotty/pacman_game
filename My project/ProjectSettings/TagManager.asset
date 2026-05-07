@@ -5,6 +5,9 @@ TagManager:
   serializedVersion: 3
   tags:
   - Collision
+  - Enemy
+  - Pill
+  - PillMap
   layers:
   - Default
   - TransparentFX
